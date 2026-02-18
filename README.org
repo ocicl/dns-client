@@ -3,7 +3,7 @@
 A pure-lisp DNS record client
 
 |---------+------------------------------------------------|
-| source  | git:https://github.com/Shinmera/dns-client.git |
-| commit  | 22361ae                                        |
+| source  | git:https://codeberg.org/shinmera/dns-client.git |
+| commit  | 0000000                                        |
 | systems | dns-client                                     |
 |---------+------------------------------------------------|
