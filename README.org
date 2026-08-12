@@ -6,4 +6,4 @@ A pure-lisp DNS record client
 | source  | git:https://codeberg.org/shinmera/dns-client.git |
 | commit  | 5e861b2                                        |
 | systems | dns-client                                     |
-|---------+------------------------------------------------|
+|---------+------------------------------------------------| 
